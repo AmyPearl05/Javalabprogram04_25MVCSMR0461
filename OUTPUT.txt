@@ -1,0 +1,4 @@
+PASS — javac compilation and execution completed with exit code 0.
+Shape: Circle; Area: 78.5
+Shape: Rectangle; Area: 50.0
+Shape: Triangle; Area: 30.0
